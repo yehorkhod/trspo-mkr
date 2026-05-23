@@ -1,0 +1,11 @@
+target/
+.lein-*
+.nrepl-port
+pom.xml.asc
+.cpcache/
+.DS_Store
+.idea/
+.vscode/
+*.iml
+.clj-kondo/
+.lsp/
